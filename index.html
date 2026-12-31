@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مُهلة — إدارة مكاتب المحاماة</title>
+<meta name="description" content="مُهلة: تطبيق إدارة مكاتب المحاماة — قضايا وجلسات ومواعيد طعون ومستندات وموظفون في مكان واحد. تجربة لمدة شهر، والسعر يُعلن قريبًا.">
+<link rel="icon" href="assets/mohla-seal-gold.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<meta property="og:title" content="مُهلة — إدارة مكاتب المحاماة">
+<meta property="og:description" content="مهلتك القانونية تحت عينك دائمًا. تجربة لمدة شهر، والسعر يُعلن قريبًا.">
+<meta property="og:image" content="assets/splash-phone.webp">
+<style>
+:root{--green:#06231d;--green2:#0a352b;--gold:#c9a227;--gold2:#e3c565;--ivory:#f7f2e4;--muted:#b9c6bf}
+*{box-sizing:border-box;margin:0;padding:0;font-family:inherit}
+body{font-family:"Tajawal","Segoe UI",Tahoma,sans-serif;background:var(--green);color:var(--ivory);line-height:1.8}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(6,35,29,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(201,162,39,.35);z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;font-size:26px;font-weight:800}
+.brand img{height:46px}
+.brand small{display:block;font-size:13px;color:var(--gold2);font-weight:500}
+nav.links{display:flex;gap:22px;flex-wrap:wrap;font-size:15px;color:var(--muted)}
+nav.links a:hover{color:var(--gold2)}
+.btn{display:inline-block;background:var(--gold);color:#1d1602;font-weight:800;padding:12px 26px;border-radius:12px;border:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--gold2);border:1px solid var(--gold)}
+.hero{text-align:center;padding:84px 0 64px;background:radial-gradient(ellipse at 50% -10%,#14503f 0%,var(--green) 62%)}
+.kicker{color:var(--gold2);font-weight:700;letter-spacing:.5px}
+.hero h1{font-size:clamp(36px,6vw,60px);line-height:1.3;margin:14px 0}
+.hero h1 em{color:var(--gold2);font-style:normal}
+.hero p{color:var(--muted);max-width:680px;margin:0 auto 30px;font-size:18px}
+.hero .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.phone{width:min(300px,80vw);margin:48px auto 0;border-radius:34px;border:3px solid rgba(201,162,39,.55);box-shadow:0 30px 80px rgba(0,0,0,.55)}
+section{padding:72px 0}
+.sec-kicker{color:var(--gold2);font-weight:700;text-align:center}
+h2{text-align:center;font-size:clamp(28px,4vw,40px);margin:8px 0 10px}
+.sub{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 42px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--green2);border:1px solid rgba(201,162,39,.28);border-radius:18px;padding:26px}
+.card h3{color:var(--gold2);margin-bottom:8px;font-size:20px}
+.card p{color:var(--muted)}
+.vs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.vs .card.bad{opacity:.75}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.num{font-size:44px;font-weight:800;color:rgba(201,162,39,.5)}
+.dash{background:#041a15;border:1px solid rgba(201,162,39,.4);border-radius:20px;padding:26px;max-width:860px;margin:auto}
+.dash .bar{color:var(--muted);font-size:14px;border-bottom:1px solid rgba(201,162,39,.25);padding-bottom:12px;margin-bottom:18px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.stat{background:var(--green2);border-radius:14px;padding:18px;text-align:center}
+.stat b{display:block;font-size:28px;color:var(--gold2)}
+.price{max-width:460px;margin:auto;text-align:center;background:var(--green2);border:2px solid var(--gold);border-radius:22px;padding:38px 30px}
+.price .amount{font-size:40px;font-weight:800;color:var(--gold2);margin:10px 0}
+.price ul{list-style:none;text-align:right;color:var(--muted);margin:20px 0 26px}
+.price li{padding:6px 0;border-bottom:1px dashed rgba(201,162,39,.2)}
+.draft{display:inline-block;background:rgba(201,162,39,.15);color:var(--gold2);border:1px dashed var(--gold);border-radius:8px;padding:2px 12px;font-size:13px}
+details{background:var(--green2);border:1px solid rgba(201,162,39,.28);border-radius:14px;padding:18px 22px;margin:0 auto 12px;max-width:820px}
+summary{cursor:pointer;font-weight:800;color:var(--gold2)}
+details p{color:var(--muted);margin-top:8px}
+.final{text-align:center;background:radial-gradient(ellipse at 50% 120%,#14503f 0%,var(--green) 65%)}
+footer{border-top:1px solid rgba(201,162,39,.3);padding:38px 0;color:var(--muted);font-size:14px}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:640px){.wrap{padding:0 16px}.nav{justify-content:center;text-align:center}.brand{font-size:23px}.brand img{height:40px}nav.links{justify-content:center;gap:14px;font-size:14px;width:100%}.hero{padding:52px 0 48px}section{padding:52px 0}.hero p{font-size:16px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#"><img src="assets/mohla-seal-gold.png" alt="شعار مُهلة"><span>مُهلة<small>إدارة مكاتب المحاماة</small></span></a>
+  <nav class="links"><a href="#features">المزايا</a><a href="#how">كيف يعمل</a><a href="#dashboard">لوحة التحكم</a><a href="#pricing">الأسعار</a><a href="#faq">الأسئلة الشائعة</a></nav>
+  <a class="btn" href="#pricing">تجربة شهر</a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <div class="kicker">تطبيق كويتي لإدارة مكاتب المحاماة</div>
+  <h1>مهلتك القانونية <em>تحت عينك</em> دائمًا</h1>
+  <p>مُهلة يجمع قضايا مكتبك وجلساته ومستنداته ومواعيد طعونه في مكان واحد، ويحسب المواعيد تلقائيًا وينبّهك قبل أن تفوت أي مهلة.</p>
+  <div class="cta"><a class="btn" href="#pricing">تجربة لمدة شهر</a><a class="btn ghost" href="#features">شاهد المزايا</a></div>
+  <img class="phone" src="assets/splash-phone.webp" alt="شاشة افتتاحية تطبيق مُهلة">
+</div></div>
+
+<section><div class="wrap">
+  <div class="vs">
+    <div class="card bad"><h3>الطريقة القديمة</h3><p>قضايا موزعة بين ملفات ورقية ومحادثات وجداول، ومواعيد طعن تُحسب يدويًا، وجلسة تُنسى فتضيع مهلة.</p></div>
+    <div class="card"><h3>مع مُهلة</h3><p>كل قضية بجلساتها وقراراتها ومستنداتها في ملف واحد، والمواعيد تُحسب من الحكم نفسه، والتنبيه يصلك قبل الجلسة وقبل انتهاء المهلة.</p></div>
+  </div>
+</div></section>
+
+<section id="features"><div class="wrap">
+  <div class="sec-kicker">المزايا</div>
+  <h2>كل ما يحتاجه مكتبك، في تطبيق واحد</h2>
+  <p class="sub">أدوات مبنية على سير عمل مكاتب المحاماة في الكويت، لا نظام إدارة عام.</p>
+  <div class="grid">
+    <div class="card"><h3>إدارة القضايا</h3><p>ملف مستقل لكل قضية: الموكل والخصم والمحكمة والدائرة والدرجات المرتبطة، وجدول جلسات وقرارات ومنطوق أحكام بالتسلسل.</p></div>
+    <div class="card"><h3>مواعيد الطعون تلقائيًا</h3><p>تسجيل الحكم يولّد موعد الطعن وحده من جدول المواعيد المعتمد، مع تنبيهات متدرجة حتى آخر يوم.</p></div>
+    <div class="card"><h3>رول الجلسات</h3><p>رول يومي وأسبوعي وشهري جاهز للطباعة وملف PDF، ووضع جلسة مباشر لتسجيل القرار والتأجيل من قاعة المحكمة.</p></div>
+    <div class="card"><h3>مستندات وبحث</h3><p>مجلد لكل قضية يجمع ملفات Word وPDF، معاينة داخل التطبيق، وبحث داخل نص المستندات نفسها.</p></div>
+    <div class="card"><h3>موظفون وصلاحيات</h3><p>حساب لكل موظف، المحتوى ظاهر للجميع والصلاحيات على الإضافة والتعديل والحذف، وسجل تدقيق بكل إجراء.</p></div>
+    <div class="card"><h3>رابط متابعة الموكل</h3><p>رابط قراءة فقط بمدة محددة يرى منه الموكل جلسته القادمة وآخر قرار، دون حساب ودون كشف بيانات المكتب.</p></div>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="sec-kicker">كيف يعمل</div>
+  <h2>ثلاث خطوات، ومكتبك على مُهلة</h2>
+  <div class="steps">
+    <div class="card"><div class="num">01</div><h3>سجّل قضاياك</h3><p>أدخل القضية مرة واحدة ببياناتها وجلساتها ومستنداتها، أو استورد كشف قضاياك من ملف جداول.</p></div>
+    <div class="card"><div class="num">02</div><h3>وزّع العمل</h3><p>كل موظف بحسابه ومحكمته واختصاصه، وقضاياه تصله تلقائيًا، وقرارات الجلسة تُسجل في يومها.</p></div>
+    <div class="card"><div class="num">03</div><h3>تابع واطمئن</h3><p>تنبيهات الجلسات والمهل تصلك على هاتفك، ولوحة المكتب تعرض ما يحتاج انتباهك اليوم.</p></div>
+  </div>
+  <div class="grid" style="margin-top:18px">
+    <div class="card"><h3>بيانات محمية</h3><p>نسخة مشفرة على الجهاز تعمل دون إنترنت وتتزامن فور عودته، ونسخ احتياطي يومي تلقائي.</p></div>
+    <div class="card"><h3>على كل أجهزتك</h3><p>أندرويد وآيفون وكمبيوتر، بنفس البيانات والحسابات، وتحديثات تصل وحدها.</p></div>
+    <div class="card"><h3>بلا تعقيد</h3><p>واجهة عربية واضحة من أول استخدام، وبحث شامل بالكتابة أو الصوت يوصلك لأي خدمة أو قضية.</p></div>
+  </div>
+</div></section>
+
+<section id="dashboard"><div class="wrap">
+  <div class="sec-kicker">لوحة التحكم</div>
+  <h2>هذا شكل مكتبك من الداخل</h2>
+  <p class="sub">لوحة صباحية تعرض جلسات الأسبوع والمهل الخطرة والقضايا الراكدة بلمحة واحدة.</p>
+  <div class="dash">
+    <div class="bar">مُهلة — الرئيسية · القضايا · الرول · التنبيهات · المزيد</div>
+    <div class="stats">
+      <div class="stat"><b>جلسات اليوم</b>مرتبة بالوقت والمحكمة</div>
+      <div class="stat"><b>مهل خطرة</b>طعون تقترب من آخر يوم</div>
+      <div class="stat"><b>مهام الموظفين</b>منجزة ومتبقية بالاسم</div>
+    </div>
+  </div>
+</div></section>
+
+<section id="pricing"><div class="wrap">
+  <div class="sec-kicker">الأسعار</div>
+  <h2>جرّب شهرًا كاملًا أولًا</h2>
+  <p class="sub">تجربة لمدة شهر كامل، والسعر يُعلن قريبًا.</p>
+  <div class="price">
+    <span class="draft">تجربة لمدة شهر كامل</span>
+    <div class="amount">السعر قريبًا</div>
+    <p style="color:var(--muted)">جرّب مُهلة في مكتبك لمدة شهر، ثم قرّر.</p>
+    <ul>
+      <li>حساب مستقل لكل موظف بصلاحياته</li>
+      <li>قضايا وجلسات ومستندات في ملف واحد</li>
+      <li>مواعيد طعون وتنبيهات تلقائية</li>
+      <li>رول وطباعة وبرنت قضايا</li>
+      <li>دعم بالعربية</li>
+    </ul>
+    <span class="btn" aria-disabled="true">التسجيل يُفتح قريبًا</span>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="sec-kicker">أسئلة شائعة</div>
+  <h2>أسئلة يسألها كل مكتب قبل أن يبدأ</h2>
+  <details><summary>هل بيانات مكتبي آمنة؟</summary><p>بياناتك مشفرة على الجهاز وتتزامن مع حسابات مكتبك فقط، مع نسخ احتياطي يومي، ولا يطّلع عليها طرف خارج مكتبك.</p></details>
+  <details><summary>عندي قضايا حالية على ورق وجداول، أقدر أنقلها؟</summary><p>نعم، تستورد كشف قضاياك من ملف جداول، وتضيف مستندات كل قضية إلى مجلدها داخل التطبيق.</p></details>
+  <details><summary>هل يحتاج فريقي تدريبًا طويلًا؟</summary><p>لا، الواجهة عربية واضحة، والبحث الشامل يوصّل أي موظف للخدمة التي يريدها دون حفظ أماكنها.</p></details>
+  <details><summary>كم مدة التجربة؟</summary><p>شهر كامل تجرّب فيه مُهلة على قضايا مكتبك وموظفيك قبل أن تقرّر.</p></details>
+  <details><summary>كم تكلفة الاشتراك؟</summary><p>التجربة لمدة شهر كامل، والسعر يُعلن قريبًا قبل الإطلاق الرسمي.</p></details>
+</div></section>
+
+<section class="final"><div class="wrap">
+  <h2>جاهز تحفظ مهلتك؟</h2>
+  <p class="sub">تجربة لمدة شهر كامل، والسعر يُعلن قريبًا.</p>
+  <span class="btn" aria-disabled="true">التسجيل يُفتح قريبًا</span>
+</div></section>
+
+<footer><div class="wrap foot">
+  <div><b style="color:var(--gold2)">مُهلة</b> — إدارة مكاتب المحاماة</div>
+  <nav class="links"><a href="#features">المزايا</a><a href="#how">كيف يعمل</a><a href="#pricing">الأسعار</a><a href="#faq">الأسئلة الشائعة</a></nav>
+  <div>© مُهلة — جميع الحقوق محفوظة</div>
+</div></footer>
+</body>
+</html>
